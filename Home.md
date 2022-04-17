@@ -1,0 +1,23 @@
+# What is Autoshare?
+Autoshare is a Kotlin-based Android application for vehicle renting and maintenance. As an Autoshare user, you can make your trips easier and more affordable with these key features:
+* rent others' vehicles by date and location
+* track your own vehicles maintenance status
+* give your vehicles up for rent
+* access various useful trip detail information
+* review other users and their vehicles
+
+Autoshare has full backend support implemented via [Autoshare API](https://github.com/ppokorni/autoshare_api).
+
+
+# Contents
+* under construction
+
+# Team
+Autoshare was constructed by a team of students from the Engineering Faculty in Rijeka. The application was conceived as a project from the Software Engineering Course.
+
+### Members and roles
+* to be defined
+
+
+# Project management and planning
+* under construction
