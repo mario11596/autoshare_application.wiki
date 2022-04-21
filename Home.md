@@ -25,7 +25,11 @@ Autoshare has full backend support implemented via [Autoshare API](https://githu
 Autoshare was constructed by a team of students from the Engineering Faculty in Rijeka. The application was conceived as a project from the Software Engineering Course.
 
 ### Members and roles
-* to be defined
+* Darijan Jelušić
+* Sara Majetić
+* Lana Miličević
+* Mario Negovetić
+* Patrik Pokorni
 
 
 # Project management and planning
