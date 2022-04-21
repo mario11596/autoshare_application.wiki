@@ -10,7 +10,16 @@ Autoshare has full backend support implemented via [Autoshare API](https://githu
 
 
 # Contents
-* under construction
+* How to use
+* Login and registration
+* Navigation bar and home screen 
+* Search tab
+* Info tab (In progress)
+* Add tab (In progress)
+* Messages tab (In progress)
+* User tab (In progress)
+* Autoshare API
+* Testing
 
 # Team
 Autoshare was constructed by a team of students from the Engineering Faculty in Rijeka. The application was conceived as a project from the Software Engineering Course.
