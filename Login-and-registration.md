@@ -42,5 +42,10 @@ Registration works in a similar way as login. It is checked that all the necessa
 }
 
 ```
+# Issues
+[#4](https://github.com/mario11596/autoshare_application/issues/4) [#13](https://github.com/mario11596/autoshare_application/issues/13) 
 
-# Problems
+# Tasks and assignees
+Following list shows an overview of tasks and team members who have chosen to do them:
+- Login and registration screen - Mario Negovetić
+- Login and registration (server side) - Patrik Pokorni
