@@ -5,7 +5,7 @@ The first screen we needed to develop was the login and registration screen. In 
 The following part explains every feature of this part of the application seperatly.
 
 ## Login
-When the user enters their account data, the login function is launched, which allows sending data to a remote webserver on Digital Ocean using the API call. On the server, BCrypt algorithms compare database data and input data. If the credentials are correct, the token and user object will be sent to the application as response object, which will be saved locally in userPreferences. The token allows the user to log in to the application and access to all contents 
+When the user enters their account data, the login function is launched, which allows sending data to a remote webserver on Digital Ocean using the API call. On the server, BCrypt algorithms compare database data and input data. If the credentials are correct, the token and user object will be sent to the application as response object, which will be saved locally in _userPreferences_. The token allows the user to log in to the application and access to all contents 
 ```kotlin
 class AuthRepository(
     private val api: AuthApi,
