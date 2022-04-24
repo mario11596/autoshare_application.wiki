@@ -42,4 +42,4 @@ Since we are using the Scrumban method to manage this project and tasks, we didn
 
 ## Program Evaluation and Review Technique (PERT)
 
-![pert](https://user-images.githubusercontent.com/78230349/164983657-99ad3c13-0448-43f8-8218-b098ee26909e.jpg)
+![PERT](https://user-images.githubusercontent.com/78230349/164985758-c03e4233-d18f-4de2-b50f-09ff1783cdc1.png)
