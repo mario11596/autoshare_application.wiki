@@ -48,4 +48,5 @@ Registration works in a similar way as login. It is checked that all the necessa
 # Tasks and assignees
 Following list shows an overview of tasks and team members who have chosen to do them:
 - Login and registration screen - Mario Negovetić
+- Login and registration hotfix - Lana Miličević
 - Login and registration (server side) - Patrik Pokorni
