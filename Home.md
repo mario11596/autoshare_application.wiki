@@ -36,4 +36,7 @@ Since we are using the Kanban method to manage this project and tasks, we didn't
 
 
 # Project management and planning
-* under construction
+## Work breakdown structure (WBS)
+
+
+## Program Evaluation and Review Technique (PERT)
