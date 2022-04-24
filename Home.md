@@ -41,4 +41,5 @@ Since we are using the Kanban method to manage this project and tasks, we didn't
 ![WBS](https://user-images.githubusercontent.com/78230349/164983523-c6084b49-1445-4db7-ab1c-939035101e87.png)
 
 ## Program Evaluation and Review Technique (PERT)
-![PERT](https://user-images.githubusercontent.com/78230349/164982990-2bc63fef-ef36-45d1-913b-db91895b9ae8.png)
+
+![pert](https://user-images.githubusercontent.com/78230349/164983657-99ad3c13-0448-43f8-8218-b098ee26909e.jpg)
