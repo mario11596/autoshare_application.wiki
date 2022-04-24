@@ -36,7 +36,8 @@ Since we are using the Kanban method to manage this project and tasks, we didn't
 
 
 # Project management and planning
-## Work breakdown structure (WBS)
 
+## Work breakdown structure (WBS)
+![wbs](https://user-images.githubusercontent.com/78230349/164982773-2f0f6f8b-e49a-4588-b839-25a4b6c657a6.png)
 
 ## Program Evaluation and Review Technique (PERT)
