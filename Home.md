@@ -31,6 +31,9 @@ Autoshare was constructed by a team of students from the Engineering Faculty in 
 * Mario Negovetić
 * Patrik Pokorni
 
+### Roles
+Since we are using the Kanban method to manage this project and tasks, we didn't define a fixed hierarchy or any specific roles. Each member chooses the task they will work on and assigns another member to review his or her work and changes.
+
 
 # Project management and planning
 * under construction
