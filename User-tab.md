@@ -1,5 +1,4 @@
-# User tab
-
+# Introduction
 The final tab in the navigation bar. This tab conains three buttons that lead to user's personal information, card information and personal vehicles. The main features of these screens are editing user's personal information and editing, adding or deleting their cards and vehicles. On the information screen, the user can also check their average rating scores.
 
 
