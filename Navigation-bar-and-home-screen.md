@@ -1,4 +1,4 @@
-#  Navigation bar and home screen
+#  Introduction
 
 Autoshare's home screen is the core of the application. Once logged in, the user starts using the application from this screen. It binds the app toghether and serves to access all of its features.
 
