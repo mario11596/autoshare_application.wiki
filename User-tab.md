@@ -34,8 +34,8 @@ private fun applyCardFormatting() {
 }
 ```
 
-###Problems
-Our biggest problem with card was allowing us to delete the card. At first we wanted a delete sign next to each card and to automatically delete the default card, but we couldn't enable it.
+### Problems
+Our biggest problem with card was allowing to delete the card. At first we wanted a delete sign next to each card and to automatically delete the default card, but we couldn not enable it. For some unknown reason, android could not recognize which object should delete. After researching, we came to the conclusion that it is the best to allow users to delete on left swipe for each card.
 
 ## Vehicles
 In progress
