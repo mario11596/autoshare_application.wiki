@@ -6,7 +6,33 @@ The final tab in the navigation bar. This tab conains three buttons that lead to
 In progress
 
 ## Cards
-In progress
+### List of cards
+The ```UserCardInfoActivity``` displays all user`s cards that are saved in shared preferences. By storing locally sensitive informations, such as, card number and CVV, we protect the user.
+The main functionality we have enabled here is that the user can delete the card by moving the card to the left with his finger after which he gets a pop up screen to confirm the deletion.
+
+```kotlin
+private var itemTouchHelperCallback: ItemTouchHelper.SimpleCallback = object : ItemTouchHelper.SimpleCallback(0, ItemTouchHelper.LEFT) {
+    override fun onMove(recyclerView: RecyclerView, viewHolder: RecyclerView.ViewHolder, target: RecyclerView.ViewHolder): Boolean {
+       return false
+    }
+
+    override fun onSwiped(viewHolder: RecyclerView.ViewHolder, direction: Int) {
+       callDialog(viewHolder.layoutPosition)
+    }
+}
+```
+To create a list of cards, we used a ```CardListAdapter```. Recycler View fills in each card separately with its data, and if the user deletes one of his card, the screen will refresh and the user will see the new current status.
+
+### Add new card
+The user can add a new card by entering card number, due, cvv, holder name and surname, address, city, postal code and country. If all data is entered, a new object will be created as ```newCardUser``` and it will be saved in shared preferences. The functionality we have enabled here is that while the user enters data, three listeners are used at the same time. When entering the card number, the char '-' will be appear after every four numbers. Also, when entering a due date, the char '\' will be placed between the number of months and the year, while with cvv input, it is checked whether the user has entered exactly four numbers.
+
+```kotlin
+private fun applyCardFormatting() {
+   card_number.addTextChangedListener(CardNumberFormatX())
+   card_due.addTextChangedListener(DueDateFormat())
+   card_cvv.addTextChangedListener(CvvFormat())
+}
+```
 
 ## Vehicles
 In progress
