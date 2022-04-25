@@ -34,6 +34,9 @@ private fun applyCardFormatting() {
 }
 ```
 
+###Problems
+Our biggest problem with card was allowing us to delete the card. At first we wanted a delete sign next to each card and to automatically delete the default card, but we couldn't enable it.
+
 ## Vehicles
 In progress
 
