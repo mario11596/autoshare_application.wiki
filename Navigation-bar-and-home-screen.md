@@ -53,6 +53,7 @@ The user can view current fuel prices in Croatia by fuel type and gas station di
                 }
             }
         }
+    }
 ```
 #### Traffic info
 This screen will contain current traffic information for Croatia. Its construction is in progress.
