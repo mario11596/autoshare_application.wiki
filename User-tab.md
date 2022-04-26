@@ -1,9 +1,9 @@
 # Introduction
-The final tab in the navigation bar. This tab conains three buttons that lead to user's personal information, card information and personal vehicles. The main features of these screens are editing user's personal information and editing, adding or deleting their cards and vehicles. On the information screen, the user can also check their average rating scores.
+The final tab in the navigation bar. Through the user tab, users can access all details concerning their profile, as well as app-related info. This tab contains three buttons that lead to user's personal information, card information, and personal vehicles. The main features of these screens are editing user's personal information and editing, adding, or deleting their cards and vehicles. On the information screen, the user can also check their average rating scores.
 
 
 ## Information
-In progress
+The information screen provides the user an overview of their profile and personal information such as name, age, email, and license ID. It also lets the user see their scores as renter/retee. Through this screen, the user can also edit all their profile info, excluding ratings.
 
 ## Cards
 ### List of cards
@@ -38,7 +38,10 @@ private fun applyCardFormatting() {
 Our biggest problem with card was allowing to delete the card. At first we wanted a delete sign next to each card and to automatically delete the default card, but we couldn not enable it. For some unknown reason, android could not recognize which object should delete. After researching, we came to the conclusion that it is the best to allow users to delete on left swipe for each card.
 
 ## Vehicles
-In progress
+The user can view, add and edit their personal vehicles and vehicle details from this tab. Construction in progress.
+
+## App info
+All Autoshare relevant for the user can be accessed through this tab. Construction in progress.
 
 # Issues
 
