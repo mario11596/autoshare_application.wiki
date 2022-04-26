@@ -3,7 +3,7 @@ The final tab in the navigation bar. Through the user tab, users can access all 
 
 
 ## Information
-The information screen provides the user an overview of their profile and personal information such as name, age, email, and license ID. It also lets the user see their scores as renter/retee. Through this screen, the user can also edit all their profile info, excluding ratings.
+The information screen provides the user an overview of their profile and personal information such as name, age, email, and license ID. It also lets the user see their average scores as renter/retee. Through this screen, the user can also edit all their profile info, excluding ratings.
 
 ## Cards
 ### List of cards
