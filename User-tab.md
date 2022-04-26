@@ -41,7 +41,7 @@ Our biggest problem with card was allowing to delete the card. At first we wante
 The user can view, add and edit their personal vehicles and vehicle details from this tab. Construction in progress.
 
 ## App info
-All Autoshare relevant for the user can be accessed through this tab. Construction in progress.
+All relevant app info for the user can be accessed through this tab. Construction in progress.
 
 # Issues
 
