@@ -1,22 +1,27 @@
 #  Introduction
 
-Autoshare's home screen is the core of the application. Once logged in, the user starts using the application from this screen. It binds the app toghether and serves to access all of its features.
+Autoshare's home screen is the core of the application. Once logged in, the user starts using the application from this screen. It binds the app toghether and serves as an access point for all of its features.
 
 
 # Tab navigation
-The home screen contains 5 tabs, each of which represents a core feature of the app.
+The home screen contains 5 tabs, each of which represent a core feature of the app. The tabs are:
 
 ## Search tab
-As the key feature Autoshare is built around, this tab is the first one on the home screen. From there, a user can input the location and time period for which they wish to perform a search of available vehicles.
+As the key feature Autoshare is built around, this tab is the first one on the home screen. From there, a user can choose the location and time period for which they wish to perform a search of available vehicles.
 
 When picking a location, a separate location input activity with a search bar and map is opened. It utilises Google's [**AutocompleteSupportFragment**](https://developers.google.com/maps/documentation/places/android-sdk/reference/com/google/android/libraries/places/widget/AutocompleteSupportFragment) and [**SupportMapFragment**](https://developers.google.com/android/reference/com/google/android/gms/maps/SupportMapFragment) for an interactive and precise location-picking experience.
 
 
 ## Info tab
+
 The info tab is a place from which a user can access information relevant for their trip, straight from the Autoshare platform. It holds buttons that lead to the following activities:
 
 #### Weather forecast
-Weather forecast consists of two screens: an activity where the user can input the desired location for getting the forecast, and a fragment where current weather and 7-day forecast is displayed.
+
+Weather forecast consists of two screens: 
+- an activity where the user can search for and select the location
+- a fragment where the selected location's current weather and 7-day forecast is displayed.
+
 Location picking also uses a AutocompleteSupportFragment, and fetches data through [Open Weather API](https://openweathermap.org/api/).
 
 #### Fuel prices
@@ -56,16 +61,16 @@ The user can view current fuel prices in Croatia by fuel type and gas station di
     }
 ```
 #### Traffic info
-This screen will contain current traffic information for Croatia. Its construction is in progress.
+This screen will contain current traffic information for Croatia. 🚧 It's construction is in progress. 🚧
 
 
 ## Add tab
 Another key feature of the app is making your vehicles available for rent in a certain time frame through add tab, hence this tab is the centermost one.
-Construction in progress.
+🚧 Construction in progress. 🚧
 
 
 ## Messages tab
-In order for users to discuss any renting details, they can communicate through Autoshare's chat. Construction in progress.
+In order for users to discuss any renting details, they can communicate through Autoshare's chat. 🚧 Construction in progress. 🚧
 
 
 ## User tab
@@ -83,7 +88,7 @@ Construction in progress.
 
 #### App info
 All Autoshare relevant for the user can be accessed through this tab.
-Construction in progress.
+🚧 Construction in progress. 🚧
 
 
 
@@ -91,7 +96,7 @@ Construction in progress.
 
 
 # Issues
-[#3](https://github.com/mario11596/autoshare_application/issues/3) [#5](https://github.com/mario11596/autoshare_application/issues/5) [#8](https://github.com/mario11596/autoshare_application/issues/8) [#9](https://github.com/mario11596/autoshare_application/issues/9) [#14](https://github.com/mario11596/autoshare_application/issues/14) [#15](https://github.com/mario11596/autoshare_application/issues/15) [#16](https://github.com/mario11596/autoshare_application/issues/16) [#17](https://github.com/mario11596/autoshare_application/issues/17) [#32](https://github.com/mario11596/autoshare_application/issues/32)
+**App:** [#3](https://github.com/mario11596/autoshare_application/issues/3) [#5](https://github.com/mario11596/autoshare_application/issues/5) [#8](https://github.com/mario11596/autoshare_application/issues/8) [#9](https://github.com/mario11596/autoshare_application/issues/9) [#14](https://github.com/mario11596/autoshare_application/issues/14) [#15](https://github.com/mario11596/autoshare_application/issues/15) [#16](https://github.com/mario11596/autoshare_application/issues/16) [#17](https://github.com/mario11596/autoshare_application/issues/17) [#32](https://github.com/mario11596/autoshare_application/issues/32)
 
 # Assignees
 -   Darijan Jelušić

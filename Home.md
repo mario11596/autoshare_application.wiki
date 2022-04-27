@@ -6,7 +6,7 @@ Autoshare is a Kotlin-based Android application for vehicle renting and maintena
 * access various useful trip detail information
 * review other users and their vehicles
 
-Autoshare has full backend support implemented via [Autoshare API](https://github.com/ppokorni/autoshare_api).
+Autoshare backend support is implemented via [Autoshare API](https://github.com/ppokorni/autoshare_api), a [Laravel framework](https://laravel.com/) PHP web app.
 
 
 # Contents
@@ -22,7 +22,7 @@ Autoshare has full backend support implemented via [Autoshare API](https://githu
 * Testing
 
 # Team
-Autoshare was constructed by a team of students from the Engineering Faculty in Rijeka. The application was conceived as a project from the Software Engineering Course.
+Autoshare was constructed by a team of students from the Faculty of Engineering Rijeka. The application was conceived as a project from the Software Engineering Course.
 
 ### Members and roles
 * Darijan Jelušić
