@@ -6,6 +6,7 @@ This tab contains three buttons that lead to all information about weather forec
 ## Fuel prices
 
 ## Roads and traffic info
+This screen will contain current traffic information for Croatia. 🚧 It's construction is in progress. 🚧
 
 # Issues
 
