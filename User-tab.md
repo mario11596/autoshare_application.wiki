@@ -38,15 +38,123 @@ private fun applyCardFormatting() {
 }
 ```
 
+
+## Vehicles
+🚧 Construction in progress. 🚧
+
+The user can view, add and manage their personal vehicles and vehicle details from this tab. 
+When this tab is accessed, a list of the user's vehicles is shown, and a button at the bottom of the screen can be used to add a new one.
+
+### Adding a new vehicle
+A new vehicle can be added through 2 phases: basic details and extra info. The basic details include all non-nullable vehicle parameters (brand, model, seats and doors count, manufacture year, license plate, registration expiry date, image) and an optional description. In the second phase, the user can add extra vehicle details, metrics and available features.
+
+#### Basic vehicle information
+The flow of adding a new wehicle spreads across 3 screens, realised as fragments of `VehicleAddActivity` and connected through `VehicleInfoViewModel`. In the first one (`BrandFragment`), the user selects their vehicle's manufacturer from a list of manufacturers gotten from [NHTSA Vehicle API](https://vpic.nhtsa.dot.gov/api/). This screen was constructed in such a way to ensure manufacturer name consistency throughtout the Autoshare community (and database). The list is interactive and updated on every key change, prompting up to 10 suggestions that match with the current state of the user's input.
+
+The next screen (`ModelFragment`) does the same, but for model. Depending on manufacturer (brand) selection in the previous screen, a call is made to the same API to fetch all models of that manufacturer.
+```kotlin
+    /**
+     * Method for making model name suggestions in recyclerview.
+     * Max length is 10 as to better the user experience.
+     *
+     * @param substring: value of model name in edit text
+     */
+    @SuppressLint("NotifyDataSetChanged")
+    private fun handleDisplayedModels(substring: String) {
+        val tmpModelsList = mutableListOf<ModelInfo>()
+
+        modelsList.forEach { model ->
+            if (model.Model_Name.replace("\\s".toRegex(), "")
+                    .startsWith(substring.replace("\\s".toRegex(), ""))
+            ) {
+                tmpModelsList.add(model)
+            }
+
+            if (tmpModelsList.size >= 10) {
+                adapter.setItems(tmpModelsList)
+                adapter.notifyDataSetChanged()
+                return
+            }
+        }
+
+        adapter.setItems(tmpModelsList)
+        adapter.notifyDataSetChanged()
+    }
+```
+
+The third screen (`DetailsFragment`) lets the user input all the remaning previously mentioned values, keeping the finish button disabled while non-nullable values are null or empty. A feature worth mentioning here is the image - it is loaded as a Bitmap and converted to a base64 String to be stored on the backend. All of this, and the necessary UI changes associated with image loading, is done through a custom image handler.
+
+```kotlin
+    /**
+     * Load image URI, apply default resolution and perform necessary UI changes.
+     */
+    private var selectedImageHandler =
+        registerForActivityResult(StartActivityForResult()) { result: ActivityResult ->
+            if (result.resultCode == Activity.RESULT_OK) {
+                val data = result.data
+                if (data != null && data.data != null) {
+                    val selectedImageUri: Uri? = data.data
+
+                    try {
+                        val selectedImageBitmap = MediaStore.Images.Media.getBitmap(
+                            requireActivity().contentResolver,
+                            selectedImageUri
+                        )
+
+                        val maxSize = 720
+                        val outWidth: Int
+                        val outHeight: Int
+                        if (selectedImageBitmap.width > selectedImageBitmap.height) {
+                            outWidth = maxSize
+                            outHeight =
+                                selectedImageBitmap.height * maxSize / selectedImageBitmap.width
+                        } else {
+                            outHeight = maxSize
+                            outWidth =
+                                selectedImageBitmap.width * maxSize / selectedImageBitmap.height
+                        }
+
+                        val resizedBitmap =
+                            Bitmap.createScaledBitmap(
+                                selectedImageBitmap,
+                                outWidth,
+                                outHeight,
+                                false
+                            )
+
+                        selectedImageBase64 = encodeBitmapToBase64(resizedBitmap)
+
+                        iv_added_image.setImageBitmap(selectedImageBitmap)
+                        iv_added_image.visibility = VISIBLE
+                        iv_add_image.visibility = INVISIBLE
+                        tv_add_image.visibility = INVISIBLE
+
+                        btn_add_image.setBackgroundColor(
+                            ContextCompat.getColor(
+                                requireContext(),
+                                R.color.light_grey
+                            )
+                        )
+                        btn_add_image.text = getString(R.string.change)
+
+                        checkRequiredInputs()
+                    } catch (e: IOException) {
+                        e.printStackTrace()
+                    }
+                }
+            }
+        }
+```
+
+Finally, when information has been entered, on the click of the "Save vehicle" button
+
+
 ### Problems
 
-We've had issues while trying to implement card deletion. At first, we tried to have a delete button but we culdn't get it to work. There was a wierd issue with unknown cause making Android to sometimes delete the wrong object. 
+We've had issues while trying to implement card deletion. At first, we tried to have a delete button but we couldn't get it to work. There was a wierd issue with unknown cause making Android to sometimes delete the wrong object. 
 
 After researching, we came to the conclusion that it is the best to allow users to delete on left swipe for each card.
 
-## Vehicles
-
-The user can view, add and manage their personal vehicles and vehicle details from this tab. 🚧 Construction in progress. 🚧
 
 ## App info
 
