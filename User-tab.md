@@ -188,7 +188,7 @@ All relevant app info for the user can be accessed through this tab. 🚧 Constr
 
 # Issues
 
-**App:** [#8](https://github.com/mario11596/autoshare_application/issues/8) [#9](https://github.com/mario11596/autoshare_application/issues/9) [#12](https://github.com/mario11596/autoshare_application/issues/12) [#19](https://github.com/mario11596/autoshare_application/issues/19) [#23](https://github.com/mario11596/autoshare_application/issues/23) [#32](https://github.com/mario11596/autoshare_application/issues/32)
+**App:** [#5](https://github.com/mario11596/autoshare_application/issues/5) [#8](https://github.com/mario11596/autoshare_application/issues/8) [#9](https://github.com/mario11596/autoshare_application/issues/9) [#12](https://github.com/mario11596/autoshare_application/issues/12) [#17](https://github.com/mario11596/autoshare_application/issues/17) [#19](https://github.com/mario11596/autoshare_application/issues/19) [#23](https://github.com/mario11596/autoshare_application/issues/23) [#32](https://github.com/mario11596/autoshare_application/issues/32)
 
 **Api:** [#1](https://github.com/ppokorni/autoshare_api/issues/1) [#8](https://github.com/ppokorni/autoshare_api/issues/8)
 
