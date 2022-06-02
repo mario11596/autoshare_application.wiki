@@ -146,14 +146,40 @@ The third screen (`DetailsFragment`) lets the user input all the remaning previo
         }
 ```
 
-Finally, when information has been entered, on the click of the "Save vehicle" button
+Finally, when information has been entered, on the click of the "Save vehicle" button, all entered vehicle info is sent to to the server through a POST request.
+```kotlin
+    @FormUrlEncoded
+    @POST("vehicles/create")
+    suspend fun createVehicle(
+        @Field("owner_id") ownerID: Int,
+        @Field("brand") brand: String,
+        @Field("model") model: String,
+        @Field("year") year: Int,
+        @Field("seat_count") seats: Int,
+        @Field("door_count") doors: Int,
+        @Field("licence_plate") licensePlate: String,
+        @Field("registered_until") registeredUntil: Date,
+        @Field("image") image: String,
+        @Field("description") description: String,
+        @Field("rent_cost") rentCost: Float,
+        @Field("daily_distance_limit") dailyDistanceLimit: Float,
+        @Field("cost_per_kilometer") costPerKilometer: Float,
+        @Field("rating_avg") ratingAvg: Float
+    ): Vehicle
+```
+
+The user is taken to a new screen with a message about vehicle adding success, where from they can navigate back to Autoshare or continue adding extra vehicle information.
+
+
+#### Extra vehicle information
+🚧 Construction in progress. 🚧
 
 
 ### Problems
 
-We've had issues while trying to implement card deletion. At first, we tried to have a delete button but we couldn't get it to work. There was a wierd issue with unknown cause making Android to sometimes delete the wrong object. 
+* We've had issues while trying to implement card deletion. At first, we tried to have a delete button but we couldn't get it to work. There was a weird issue with unknown cause making Android to sometimes delete the wrong object. After researching, we came to the conclusion that it is the best to allow users to delete on left swipe for each card.
 
-After researching, we came to the conclusion that it is the best to allow users to delete on left swipe for each card.
+* The NHTSA Vehicle API brands response was too large to handle, and would slow the application down. Considering that the list is unlikely to change much in practice, we saved that list locally to `res/raw/brands.json`, where it is read every time the brand fragment is created. The list is sorted alphabetically as to optimise performance a bit, considering the search for brands finishes on 10 matches found. As future work, we would like to optimise search performance even further and implement searching through multiple words - e.g., searching for "Rover" would list "Land Rover" as a match.
 
 
 ## App info
