@@ -11,13 +11,13 @@ Autoshare backend support is implemented via [Autoshare API](https://github.com/
 
 # Contents
 * How to use
-* Login and registration
-* Navigation bar and home screen 
-* Search tab
+* [Login and registration](https://github.com/mario11596/autoshare_application/wiki/Login-and-registration)
+* [Navigation bar and home screen](https://github.com/mario11596/autoshare_application/wiki/Navigation-bar-and-home-screen)
+* [Search tab](https://github.com/mario11596/autoshare_application/wiki/Search-tab)
 * Info tab (In progress)
-* Add tab (In progress)
+* [Add tab](https://github.com/mario11596/autoshare_application/wiki/Add-tab) (In progress)
 * Messages tab (In progress)
-* User tab (In progress)
+* [User tab](https://github.com/mario11596/autoshare_application/wiki/User-tab) (In progress)
 * Autoshare API
 * Testing
 
