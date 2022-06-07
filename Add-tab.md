@@ -15,3 +15,19 @@ This screen is realised through `PriceFragment`, and holds 3 input fields: daily
 
 
 ### Dates screen
+
+---
+
+# Problems
+* There was an issue with changing rent prices and limits, that showed to be caused by a fault at the backend. Initially, an update request could not be sent without also sending a value for vehicle image. Upon resolving this issue, update requests from the frontend functioned normally.
+
+* Still, updating rent prices and limits as parameters of a vehicle is not optimal because that way, a user should not be able to have more than one availability for their vehicle present at any time. If a user were to have multiple availabilities for a vehicle at the same time, they would all have the same price and it would be the price of the most newly made availability.
+
+---
+
+# Issues
+
+---
+
+# Credits
+* [Storyset Illustrations](https://storyset.com/)
