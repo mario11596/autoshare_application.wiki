@@ -186,6 +186,8 @@ The user is taken to a new screen with a message about vehicle adding success, w
 
 All relevant app info for the user can be accessed through this tab. 🚧 Construction in progress. 🚧
 
+---
+
 # Issues
 
 **App:** [#5](https://github.com/mario11596/autoshare_application/issues/5) [#8](https://github.com/mario11596/autoshare_application/issues/8) [#9](https://github.com/mario11596/autoshare_application/issues/9) [#12](https://github.com/mario11596/autoshare_application/issues/12) [#17](https://github.com/mario11596/autoshare_application/issues/17) [#19](https://github.com/mario11596/autoshare_application/issues/19) [#23](https://github.com/mario11596/autoshare_application/issues/23) [#32](https://github.com/mario11596/autoshare_application/issues/32)
@@ -197,3 +199,8 @@ All relevant app info for the user can be accessed through this tab. 🚧 Constr
 * Lana Miličević
 * Mario Negovetić
 
+---
+
+# Credits
+* [Storyset Illustrations](https://storyset.com/)
+* [icons8 ](https://icons8.com/) for car extras icons
