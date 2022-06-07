@@ -117,6 +117,8 @@ The user can view current fuel prices in Croatia by fuel type and gas station di
 ## Roads and traffic info
 This screen will contain current traffic information for Croatia. 🚧 It's construction is in progress. 🚧
 
+---
+
 # Issues
 
 **App:** [#14](https://github.com/mario11596/autoshare_application/issues/14) [#16](https://github.com/mario11596/autoshare_application/issues/16) [#15](https://github.com/mario11596/autoshare_application/issues/15) 
@@ -126,3 +128,11 @@ This screen will contain current traffic information for Croatia. 🚧 It's cons
 * Lana Miličević
 * Mario Negovetić
 * Sara Majetić
+
+--- 
+
+# Credits
+* [Storyset Illustrations](https://storyset.com/) for weather illustration
+* [Material Icons](https://mui.com/material-ui/material-icons/)
+* Pressure Sensor by Randolph Novino from [NounProject.com](NounProject.com)
+* Gas station logos have been taken from their respective web pages.
